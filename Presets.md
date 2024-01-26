@@ -28,4 +28,3 @@ Here are example profile presets. To use them, copy the text, then click the pre
 [[9,"F",120,60,1.2,1.8,"left"],[7,"D",60,36,1.2,2.6,"right"],[13,"J",324,60,1.2,1.8,"right"],[14,"K",384,36,1.2,2.6,"left"]]
 ```
 
-Please feel free to send in your own ones and I will update this list!
