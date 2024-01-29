@@ -1,5 +1,20 @@
 Here are example profile presets. To use them, copy the text, then click the presets option in the toolbar (looks like bookmarks) and paste it in the box that appears. Then click save to apply it.
 
+## Custom
+### DPAD
+```
+[[4,"A",12,84,1,1,"right"],[22,"S",84,156,1,1,"top"],[44,"__",84,84,1,1,"centre"],[26,"W",84,12,1,1,"bottom"],[7,"D",156,84,1,1,"left"],[79,"▶",564,84,1,1,"left"],[80,"◀",420,84,1,1,"right"],[81,"▼",492,156,1,1,"top"],[82,"▲",492,12,1,1,"bottom"],[56,"/ ?",492,84,1,1,"bottom"]]
+```
+
+### OSU
+```
+[[29,"Z",48,84,3.4,1,"bottom"],[27,"X",804,84,3.4,1,"bottom"]]
+```
+```
+[[9,"F",120,60,1.2,1.8,"left"],[7,"D",60,36,1.2,2.6,"right"],[13,"J",324,60,1.2,1.8,"right"],[14,"K",384,36,1.2,2.6,"left"]]
+```
+
+## Wooting keyboard layouts
 ### Default gaming
 ```
 [[4,"A",96,72,1,1,"bottom"],[22,"S",168,72,1,1,"bottom"],[7,"D",240,72,1,1,"bottom"],[225,"🡅",0,0,1.6,1,"bottomRight"],[224,"Ctrl",0,72,1.2,1,"topRight"],[44,"__",324,72,8.8,1,"bottom"],[26,"W",144,0,1,1,"bottom"]]
@@ -26,16 +41,5 @@ Here are example profile presets. To use them, copy the text, then click the pre
 
 
 
-### DPAD
-```
-[[4,"A",12,84,1,1,"right"],[22,"S",84,156,1,1,"top"],[44,"__",84,84,1,1,"centre"],[26,"W",84,12,1,1,"bottom"],[7,"D",156,84,1,1,"left"],[79,"▶",564,84,1,1,"left"],[80,"◀",420,84,1,1,"right"],[81,"▼",492,156,1,1,"top"],[82,"▲",492,12,1,1,"bottom"],[56,"/ ?",492,84,1,1,"bottom"]]
-```
 
-### OSU
-```
-[[29,"Z",48,84,3.4,1,"bottom"],[27,"X",804,84,3.4,1,"bottom"]]
-```
-```
-[[9,"F",120,60,1.2,1.8,"left"],[7,"D",60,36,1.2,2.6,"right"],[13,"J",324,60,1.2,1.8,"right"],[14,"K",384,36,1.2,2.6,"left"]]
-```
 
