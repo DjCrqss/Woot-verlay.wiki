@@ -1,0 +1,2 @@
+**The overlay doesn't show the keys being active while in certain apps or games, however, the pressure levels still show.**
+This seems to be a new Windows feature that blocks listening to key presses in apps, if this is happening, running the Wooverlay.exe desktop client in administrator mode fixes this.
